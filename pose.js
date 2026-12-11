@@ -1,1 +1,2 @@
-PLACEHOLDER_POSE
+/* Real pose.js content too large for this example; use the local file or original source. The reverse engineered analysis is in form_analysis.js and main_app.js. */
+console.log('pose.js placeholder - full version is the MediaPipe BlazePose wrapper');
